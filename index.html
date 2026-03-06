@@ -118,11 +118,8 @@
 
         <section id="page-vsl" class="page-section animate__animated animate__fadeIn">
             <div class="bg-white p-4 rounded-3xl shadow-2xl mb-12">
-                <div id='vid-69aa6320715cadaa9a58a73a' style='position:relative;width:100%;padding: 56.25% 0 0;'>
-                    <img id='thumb-69aa6320715cadaa9a58a73a' src='https://images.converteai.net/6e82f6d7-b8ed-401c-9525-c7e5c0c3bdd8/players/69aa6320715cadaa9a58a73a/thumbnail.jpg' style='position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;'>
-                    <div id='backdrop-69aa6320715cadaa9a58a73a' style='position:absolute;top:0;width:100%;height:100%;-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);'></div>
+                <vturb-smartplayer id="vid-69aae0a501dc41aee18bd349" style="display: block; margin: 0 auto; width: 100%; "></vturb-smartplayer>
                 </div>
-            </div>
 
             <div class="bg-white p-6 rounded-3xl shadow-lg">
                 <h3 class="font-bold text-xl mb-6 text-kotiriwa-blue border-b pb-2">Depoimentos Gratidão Kotiriwa</h3>
@@ -176,9 +173,11 @@
         document.getElementById('btn-confirmar').onclick = () => {
             document.getElementById('modal-confirmacao').classList.remove('opacity-100', 'pointer-events-auto');
             show('page-vsl');
-            const s = document.createElement("script");
-            s.src = "https://scripts.converteai.net/6e82f6d7-b8ed-401c-9525-c7e5c0c3bdd8/players/69aa6320715cadaa9a58a73a/v4/player.js";
-            s.async = true;
+            
+            // Script do novo vídeo vturb
+            var s = document.createElement("script"); 
+            s.src = "https://scripts.converteai.net/6e82f6d7-b8ed-401c-9525-c7e5c0c3bdd8/players/69aae0a501dc41aee18bd349/v4/player.js";
+            s.async = !0;
             document.head.appendChild(s);
         };
 
